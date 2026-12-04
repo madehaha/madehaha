@@ -14,32 +14,23 @@
 
 ## 👋 关于我
 
-<table>
-<tr>
-<td width="60%" valign="top">
+做生成模型与人机交互，也把东西真正跑起来。
 
-你好，我是 **madehaha**。
+- 🎨 生成模型 + 交互 → **T2VR**、**Nekomimi**
+- 🧱 工程落地 → 实时协同 CAD、Go / Vue 服务、电网预警系统
+- ✍️ 日常记录 → [madehaha.github.io](https://madehaha.github.io)
 
-- 🎨 喜欢做**「生成模型 + 交互」**的东西：从一句话生成 Live2D 角色（T2VR），到纯视觉驱动的应答机器人（Nekomimi）
-- 🧱 也认真做**工程落地**：Three.js 渲染 + FastAPI + WebSocket 的实时协同 CAD、Go 后端、Vue 前端
-- ⚡ 做过行业侧系统：电网设备的气象影响预警（WIAEE）
-- 🤖 用 AI 反过来提效：Arxiv 检索 + 大模型论文精读工具（Best-Arxiv-）
-- ✍️ 把过程记录在 [madehaha.github.io](https://madehaha.github.io)
+## 🚀 代表项目
 
-</td>
-<td width="40%" valign="top">
-
-**关键词**
-
-![T2V](https://img.shields.io/badge/-Text--to--Live2D-6A5AE0?style=flat-square)
-![Vision](https://img.shields.io/badge/-Vision%20Interaction-2E9EF7?style=flat-square)
-![LLM](https://img.shields.io/badge/-LLM%20Application-00C2FF?style=flat-square)
-![Realtime](https://img.shields.io/badge/-Real--time%20Collab-6A5AE0?style=flat-square)
-![3D](https://img.shields.io/badge/-Web%203D-2E9EF7?style=flat-square)
-
-</td>
-</tr>
-</table>
+| 项目 | 简介 | 技术 |
+| :--- | :--- | :--- |
+| **[T2VR](https://github.com/madehaha/T2VR)** | 文本到 Live2D 的完整建模流水线，让每个人都能和自己喜欢的角色自由交互 | `Python` `Live2D` |
+| **[Nekomimi](https://github.com/madehaha/Nekomimi)** | 纯视觉驱动的猫耳应答机器人 | `Vision` `Robot` |
+| **[CAD](https://github.com/madehaha/CAD)** | 云协同机械 CAD：浏览器端 3D 渲染、多人实时同步 | `Three.js` `FastAPI` `WebSocket` |
+| **[WIAEE](https://github.com/madehaha/WIAEE)** | 电网设备气象影响预警系统 | `Python` `Power Grid` |
+| **[Best-Arxiv-](https://github.com/madehaha/Best-Arxiv-)** | Arxiv 高级检索 + 大模型论文精读工具 | `Python` `LLM` |
+| **[BriefChat](https://github.com/madehaha/BriefChat)** | 轻量即时通讯服务 | `Go` |
+| **[madehaha.github.io](https://github.com/madehaha/madehaha.github.io)** | 个人博客：记录学习，记录生活 | `Hexo` |
 
 ## 🛠 技术栈
 
@@ -49,23 +40,16 @@
 
 </div>
 
-## 🚀 代表项目
-
-| 项目 | 简介 | 技术 |
-| :--- | :--- | :--- |
-| **[T2VR](https://github.com/madehaha/T2VR)** | 文本到 Live2D 的完整建模流水线，提供灵活接口，让每个人都能和自己喜欢的角色自由交互 | `Python` `Live2D` `Generation` |
-| **[Nekomimi](https://github.com/madehaha/Nekomimi)** | 纯视觉驱动的猫耳应答机器人 | `Vision` `Robot` |
-| **[CAD](https://github.com/madehaha/CAD)** | 云协同机械 CAD：浏览器端 3D 渲染、多人实时同步、轻量存储，双击脚本即可跑起来 | `Three.js` `FastAPI` `WebSocket` |
-| **[WIAEE](https://github.com/madehaha/WIAEE)** | 电网设备气象影响预警系统 | `Python` `Power Grid` |
-| **[Best-Arxiv-](https://github.com/madehaha/Best-Arxiv-)** | Arxiv 高级检索 + 大模型论文总结工具：自动下载 PDF、生成中文精读、带 token 审计与 GUI | `Python` `LLM` |
-| **[BriefChat](https://github.com/madehaha/BriefChat)** | 轻量即时通讯服务 | `Go` |
-| **[madehaha.github.io](https://github.com/madehaha/madehaha.github.io)** | 个人博客：记录学习，记录生活 | `Hexo` |
-
-## 📊 GitHub 数据
+## 📊 GitHub 概览
 
 <div align="center">
 
-<img height="155" src="https://streak-stats.demolab.com?user=madehaha&theme=tokyonight&hide_border=true&locale=zh" alt="streak" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madehaha&theme=tokyonight" alt="profile details" />
+
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madehaha&theme=tokyonight" alt="languages" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madehaha&theme=tokyonight&utcOffset=8" alt="productive time" />
+
+<img height="150" src="https://streak-stats.demolab.com?user=madehaha&theme=tokyonight&hide_border=true&locale=zh" alt="streak" />
 
 <img src="https://ghchart.rshah.org/6A5AE0/madehaha" width="100%" alt="contribution chart" />
 
