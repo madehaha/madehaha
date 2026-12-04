@@ -44,14 +44,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madehaha&theme=tokyonight" alt="profile details" />
-
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madehaha&theme=tokyonight" alt="languages" />
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madehaha&theme=tokyonight&utcOffset=8" alt="productive time" />
+<img width="100%" src="https://raw.githubusercontent.com/madehaha/madehaha/main/github-metrics.svg" alt="metrics" />
 
 <img height="150" src="https://streak-stats.demolab.com?user=madehaha&theme=tokyonight&hide_border=true&locale=zh" alt="streak" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madehaha&theme=tokyonight&utcOffset=8" alt="productive time" />
 
-<img src="https://ghchart.rshah.org/6A5AE0/madehaha" width="100%" alt="contribution chart" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madehaha/madehaha/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/madehaha/madehaha/output/github-snake.svg" />
+  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/madehaha/madehaha/output/github-snake.svg" />
+</picture>
 
 </div>
 
